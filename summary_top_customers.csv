@@ -1,0 +1,11 @@
+customer_id,customer_segment,region,orders,lifetime_value
+CUST-0320,Corporate,Europe,6,11188.05
+CUST-0343,Corporate,Latin America,8,10995.7
+CUST-0209,Small Business,Europe,6,9152.5
+CUST-0359,Consumer,North America,4,9102.0
+CUST-0478,Consumer,North America,6,8970.25
+CUST-0554,Consumer,Asia Pacific,10,8968.55
+CUST-0831,Corporate,Asia Pacific,8,8932.65
+CUST-0689,Consumer,Europe,8,8823.8
+CUST-0642,Corporate,North America,7,8562.55
+CUST-0774,Corporate,Europe,8,8348.45
