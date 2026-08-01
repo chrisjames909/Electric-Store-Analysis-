@@ -12,11 +12,11 @@ queries in SQL, a live-formula Excel dashboard, and a Power BI dashboard.
 | [`python/eda_electronics_sales.py`](python/eda_electronics_sales.py) | Data cleaning, EDA, and chart generation |
 | [`sql/electronics_store_analysis.sql`](sql/electronics_store_analysis.sql) | KPI, cohort, and ranking queries |
 | [`excel/Electronics_Store_Sales_Dashboard.xlsx`](excel/Electronics_Store_Sales_Dashboard.xlsx) | **Excel dashboard** — live formulas + charts |
-| [`powerbi/PowerBI_Build_Guide.md`](powerbi/PowerBI_Build_Guide.md) | DAX measures + step-by-step Power BI build guide |
+|  [dashboard electric store analysis.pbix] | Power BI Dashboard- Sum of Total Sales by Product Category |
 
 ## 📊 Live Dashboard Links
 - **Excel Dashboard:** [`excel/Electronics_Store_Sales_Dashboard.xlsx`](excel/Electronics_Store_Sales_Dashboard.xlsx)
-- **Power BI Report:** `powerbi/Electronics_Store_Sales_Report.pbix` *(build using the guide above, then commit it here — see note below)* — once published to the Power BI Service, replace this line with your report's share link, e.g. `https://app.powerbi.com/view?r=<your-report-id>`
+- **Power BI Report:** `powerbi/Electronics_Store_Sales_Report.pbix` 
 
 ## Introduction
 Data is the heartbeat of insight — this repo mirrors that idea by walking one dataset
@@ -50,13 +50,13 @@ trend table, all driven by live `SUMIF`/`SUMPRODUCT` formulas, plus a pie chart 
 trend line chart.
 
 ### 4. Power BI
-A four-page report (Executive Summary, Product Analysis, Customer Insights, Regional
-Performance) — see [`powerbi/PowerBI_Build_Guide.md`](powerbi/PowerBI_Build_Guide.md)
-for the DAX measures (including a repeat-customer-rate measure) and layout.
+A one page report on the sum of total sales by product category.
+See- [dashboard electric store analysis.pbix] | 
+Power BI Dashboard- Sum of Total Sales by Product Category |
 
 ## Tech Stack
 `Python` (pandas, numpy, matplotlib) · `SQL` (CTEs, window functions) ·
-`Microsoft Excel` · `Power BI` (DAX)
+`Microsoft Excel` · `Power BI`
 
 ## Getting Started
 ```bash
@@ -70,7 +70,7 @@ cd python && python eda_electronics_sales.py
 2. Open `excel/Electronics_Store_Sales_Dashboard.xlsx` to explore the live dashboard
 3. Run `sql/electronics_store_analysis.sql` against the cleaned CSV loaded into
    Postgres/MySQL
-4. Follow `powerbi/PowerBI_Build_Guide.md` to build the Power BI report
+4. Follow `dashboard electric store analysis.pbix` for power BI report
 
 ## Contributing
 Ideas for new analyses or dashboard improvements are welcome — open an issue or
