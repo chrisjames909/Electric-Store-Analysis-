@@ -51,8 +51,7 @@ trend line chart.
 
 ### 4. Power BI
 A one page report on the sum of total sales by product category.
-See- [dashboard electric store analysis.pbix] | 
-Power BI Dashboard- Sum of Total Sales by Product Category |
+See- [dashboard electric store analysis.pbix] 
 
 ## Tech Stack
 `Python` (pandas, numpy, matplotlib) · `SQL` (CTEs, window functions) ·
