@@ -12,7 +12,7 @@ queries in SQL, a live-formula Excel dashboard, and a Power BI dashboard.
 | [`python/eda_electronics_sales.py`](python/eda_electronics_sales.py) | Data cleaning, EDA, and chart generation |
 | [`sql/electronics_store_analysis.sql`](sql/electronics_store_analysis.sql) | KPI, cohort, and ranking queries |
 | [`excel/Electronics_Store_Sales_Dashboard.xlsx`](excel/Electronics_Store_Sales_Dashboard.xlsx) | **Excel dashboard** — live formulas + charts |
-| [dashboard electric store analysis.pbix] | Power BI Dashboard- Sum of Total Sales by Product Category |
+| [dashboard electric store analysis.pbix] | Power BI Dashboard|
 
 ## 📊 Live Dashboard Links
 - **Excel Dashboard:** [`excel/Electronics_Store_Sales_Dashboard.xlsx`](excel/Electronics_Store_Sales_Dashboard.xlsx)
